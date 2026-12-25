@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Resume - CareerMatch AI</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <header>
+        <h2>CareerMatch AI</h2>
+        <nav>
+            <a href="dashboard.html">Dashboard</a>
+            <a href="resume.html">My Resume</a>
+            <a href="jobs.html">Jobs</a>
+            <a href="recommendations.html">Recommendations</a>
+            <a href="history.html">History</a>
+            <button id="logoutBtn">Logout</button>
+        </nav>
+    </header>
+
+    <main>
+        <section class="welcome">
+            <h1>My Resume</h1>
+            <p>Upload your resume and let AI analyze your skills.</p>
+        </section>
+
+        <section class="upload-section">
+            <h2>Upload Resume</h2>
+
+            <form id="resumeForm">
+                <label for="resumeTitle">Resume Title</label>
+                <input type="text" id="resumeTitle" placeholder="Example: Python Developer Resume" required>
+
+                <label for="resumeFile">Select PDF</label>
+                <input type="file" id="resumeFile" accept=".pdf,application/pdf" required>
+
+                <button type="submit">Upload Resume</button>
+            </form>
+
+            <p id="uploadMessage"></p>
+        </section>
+
+        <section class="resume-list">
+            <h2>My Uploaded Resumes</h2>
+            <div id="resumeList">
+                Loading resumes...
+            </div>
+        </section>
+    </main>
+
+    <script src="js/dashboard.js"></script>
+    <script src="js/resume.js"></script>
+</body>
+
+</html>

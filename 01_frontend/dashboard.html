@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>CareerMatch AI Dashboard</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <header>
+        <h2>CareerMatch AI</h2>
+
+        <nav>
+            <a href="dashboard.html">Dashboard</a>
+            <a href="resume.html">My Resume</a>
+            <a href="jobs.html">Jobs</a>
+            <a href="recommendations.html">Recommendations</a>
+            <a href="history.html">History</a>
+            <button id="logoutBtn">Logout</button>
+        </nav>
+    </header>
+
+    <main>
+
+        <section class="welcome">
+            <h1>Welcome to Your Dashboard</h1>
+            <p>Find the right job based on your skills.</p>
+        </section>
+        <section class="profile-section">
+            <h2>My Profile</h2>
+
+            <p>Name: <span id="userName">Loading...</span></p>
+            <p>Email: <span id="userEmail">Loading...</span></p>
+        </section>
+
+        <section class="dashboard-cards">
+
+            <div class="card">
+                <h3>Total Resumes</h3>
+                <p id="resumeCount">0</p>
+            </div>
+
+            <div class="card">
+                <h3>Recommended Jobs</h3>
+                <p id="jobCount">0</p>
+            </div>
+
+            <div class="card">
+                <h3>Best Match</h3>
+                <p id="bestMatch">0%</p>
+            </div>
+
+        </section>
+
+        <section class="recommendations">
+
+            <h2>Recommended Jobs</h2>
+
+            <div id="jobList">
+                <p>Loading recommendations...</p>
+            </div>
+
+        </section>
+
+    </main>
+
+    <script src="js/dashboard.js"></script>
+
+</body>
+
+</html>

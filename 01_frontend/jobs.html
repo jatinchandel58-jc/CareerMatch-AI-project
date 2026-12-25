@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Find Jobs - CareerMatch AI</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <header>
+        <h2>CareerMatch AI</h2>
+        <nav>
+            <a href="dashboard.html">Dashboard</a>
+            <a href="resume.html">My Resume</a>
+            <a href="jobs.html">Jobs</a>
+            <a href="recommendations.html">Recommendations</a>
+            <a href="history.html">History</a>
+            <button id="logoutBtn">Logout</button>
+        </nav>
+    </header>
+
+    <main>
+        <section class="welcome">
+            <h1>Find Your Dream Job</h1>
+            <p>Explore opportunities that match your skills.</p>
+        </section>
+
+        <section class="job-filters">
+            <input type="text" id="searchInput" placeholder="Search job title, company or skill...">
+
+            <input type="text" id="locationInput" placeholder="Enter location">
+
+            <select id="experienceFilter">
+                <option value="">All Experience Levels</option>
+                <option value="fresher">Fresher</option>
+                <option value="0-1">0-1 Years</option>
+                <option value="1-3">1-3 Years</option>
+                <option value="3-5">3-5 Years</option>
+                <option value="5+">5+ Years</option>
+            </select>
+
+            <select id="jobTypeFilter">
+                <option value="">All Job Types</option>
+                <option value="full_time">Full Time</option>
+                <option value="part_time">Part Time</option>
+                <option value="internship">Internship</option>
+                <option value="remote">Remote</option>
+            </select>
+
+            <button id="searchBtn">Search Jobs</button>
+        </section>
+
+        <section class="job-list-section">
+            <h2>Available Jobs</h2>
+            <div id="jobList">
+                Loading jobs...
+            </div>
+        </section>
+    </main>
+
+    <script src="js/dashboard.js"></script>
+    <script src="js/jobs.js"></script>
+</body>
+
+</html>

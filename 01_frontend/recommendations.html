@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Job Recommendations - CareerMatch AI</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <header>
+        <h2>CareerMatch AI</h2>
+
+        <nav>
+            <a href="dashboard.html">Dashboard</a>
+            <a href="resume.html">My Resume</a>
+            <a href="jobs.html">Jobs</a>
+            <a href="recommendations.html">Recommendations</a>
+            <a href="history.html">History</a>
+            <button id="logoutBtn">Logout</button>
+        </nav>
+    </header>
+
+    <main>
+
+        <section class="welcome">
+            <h1>AI Job Recommendations</h1>
+            <p>Find jobs that match your resume and skills.</p>
+        </section>
+
+        <section class="recommendation-form">
+
+            <h2>Select Your Resume</h2>
+
+            <select id="resumeSelect">
+                <option value="">Loading resumes...</option>
+            </select>
+
+            <button id="recommendBtn">
+                Generate Recommendations
+            </button>
+
+            <p id="recommendMessage"></p>
+
+        </section>
+
+        <section class="recommendation-results">
+
+            <h2>Recommended Jobs</h2>
+
+            <div id="recommendationList">
+                Select a resume to get recommendations.
+            </div>
+
+        </section>
+
+    </main>
+
+    <script src="js/dashboard.js"></script>
+    <script src="js/recommendations.js"></script>
+
+</body>
+
+</html>
